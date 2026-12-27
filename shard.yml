@@ -1,0 +1,10 @@
+name: ara5704
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Family Archives Curator — family archives curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5704, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5704:
+    main: src/main.cr
